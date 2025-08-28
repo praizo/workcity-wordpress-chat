@@ -1,0 +1,61 @@
+/* Default Light Theme */
+.workcity-chat-widget.wc-light {
+  background: #fff;
+  color: #111;
+  border-color: #e5e7eb;
+}
+.workcity-chat-widget.wc-light .workcity-chat-header {
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+.workcity-chat-widget.wc-light .workcity-chat-body {
+  background: #fff;
+}
+.workcity-chat-widget.wc-light .workcity-chat-form input {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  color: #111;
+}
+.workcity-chat-widget.wc-light .workcity-chat-form button {
+  background: #111827;
+  color: #fff;
+}
+.workcity-chat-widget.wc-light .wc-bubble {
+  background: #f3f4f6;
+  color: #111;
+}
+.workcity-chat-widget.wc-light .wc-msg.me .wc-bubble {
+  background: #111827;
+  color: #fff;
+}
+
+/* Dark Theme */
+.workcity-chat-widget.wc-dark {
+  background: #111827;
+  color: #f3f4f6;
+  border-color: #374151;
+}
+.workcity-chat-widget.wc-dark .workcity-chat-header {
+  background: #0f172a;
+  border-bottom: 1px solid #374151;
+}
+.workcity-chat-widget.wc-dark .workcity-chat-body {
+  background: #111827;
+}
+.workcity-chat-widget.wc-dark .workcity-chat-form input {
+  background: #0b1220;
+  border: 1px solid #374151;
+  color: #f3f4f6;
+}
+.workcity-chat-widget.wc-dark .workcity-chat-form button {
+  background: #2563eb;
+  color: #fff;
+}
+.workcity-chat-widget.wc-dark .wc-bubble {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+.workcity-chat-widget.wc-dark .wc-msg.me .wc-bubble {
+  background: #2563eb;
+  color: #fff;
+}
